@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-01",
+  "app": "Mobile JKN",
+  "summary": {
+    "total": 200,
+    "positif": 62,
+    "negatif": 71,
+    "netral": 67,
+    "pos_ratio": 0.31,
+    "neg_ratio": 0.355
+  },
+  "baseline": {
+    "days": 7,
+    "neg_ratio": 0.2536
+  },
+  "verdict": {
+    "anomaly": true,
+    "reasons": [
+      "rasio negatif >= 35% (35.5%)"
+    ]
+  },
+  "provider": "groq",
+  "insight": {
+    "ringkasan": "Pada 1 Desember 2026 terdapat 200 ulasan aplikasi Mobile JKN; 62 positif (31%), 71 negatif (35,5%), 67 netral (33,5%). Rasio negatif naik signifikan dibanding baseline 7 hari sebelumnya (25,36%).",
+    "tren": "Sentimen negatif meningkat ~10 poin persentase (dari 25,36% ke 35,5%); positif dan netral tidak dapat dibandingkan karena data baseline tidak tersedia.",
+    "anomali": [
+      {
+        "temuan": "Lonjakan rasio negatif",
+        "bukti_angka": "neg_ratio 0,355 vs baseline 0,2536 (kenaikan 0,1014 atau 10,14 poin)",
+        "dugaan_penyebab": "Kemungkinan perubahan terbaru pada aplikasi (mis. update fitur atau bug) atau peningkatan keluhan layanan kesehatan yang memicu ulasan negatif."
+      }
+    ],
+    "rekomendasi": [
+      {
+        "tindakan": "Lakukan analisis akar penyebab (root cause analysis) pada ulasan negatif terbaru, fokus pada kata kunci utama.",
+        "alasan": "Mengidentifikasi masalah spesifik (mis. crash, UI, proses klaim) memungkinkan perbaikan cepat.",
+        "prioritas": 1
+      },
+      {
+        "tindakan": "Prioritaskan perbaikan atau rollback fitur yang dirilis dalam 7 hari terakhir yang berpotensi menurunkan kepuasan.",
+        "alasan": "Jika update menyebabkan bug, memperbaikinya dapat menurunkan rasio negatif secara langsung.",
+        "prioritas": 2
+      },
+      {
+        "tindakan": "Komunikasikan secara proaktif kepada pengguna melalui update release notes dan kanal dukungan tentang perbaikan yang sedang dilakukan.",
+        "alasan": "Transparansi meningkatkan kepercayaan dan dapat mengubah sentimen negatif menjadi netral atau positif.",
+        "prioritas": 3
+      }
+    ],
+    "catatan_keterbatasan": "Tidak tersedia data baseline untuk rasio positif dan netral, sehingga perbandingan tren hanya dapat dilakukan untuk sentimen negatif."
+  }
+}

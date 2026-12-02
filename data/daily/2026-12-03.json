@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-03",
+  "app": "Mobile JKN",
+  "summary": {
+    "total": 200,
+    "positif": 54,
+    "negatif": 71,
+    "netral": 75,
+    "pos_ratio": 0.27,
+    "neg_ratio": 0.355
+  },
+  "baseline": {
+    "days": 7,
+    "neg_ratio": 0.275
+  },
+  "verdict": {
+    "anomaly": true,
+    "reasons": [
+      "rasio negatif >= 35% (35.5%)"
+    ]
+  },
+  "provider": "groq",
+  "insight": {
+    "ringkasan": "Pada 2026-12-03 terdapat 200 ulasan; 54 positif (27%), 71 negatif (35.5%), 75 netral (37.5%).",
+    "tren": "Rasio negatif naik signifikan menjadi 35.5% dibanding baseline 7 hari sebelumnya 27.5%, menunjukkan penurunan kepuasan pengguna.",
+    "anomali": [
+      {
+        "temuan": "Lonjakan rasio ulasan negatif",
+        "bukti_angka": "Negatif 71/200 = 35.5% vs baseline 27.5%",
+        "dugaan_penyebab": "Kemungkinan terkait pembaruan aplikasi terbaru yang menyebabkan bug atau perubahan kebijakan yang tidak disukai pengguna."
+      }
+    ],
+    "rekomendasi": [
+      {
+        "tindakan": "Lakukan analisis akar penyebab pada ulasan negatif, fokus pada masalah teknis setelah update terakhir",
+        "alasan": "Identifikasi isu spesifik untuk perbaikan cepat",
+        "prioritas": 1
+      },
+      {
+        "tindakan": "Rilis perbaikan bug atau penyesuaian fitur yang menjadi keluhan utama, serta beri catatan rilis yang jelas",
+        "alasan": "Mengurangi frustasi pengguna dan menurunkan rasio negatif",
+        "prioritas": 2
+      },
+      {
+        "tindakan": "Komunikasikan secara proaktif melalui update di Play Store dan kanal dukungan, menjelaskan perbaikan dan meminta feedback",
+        "alasan": "Meningkatkan kepercayaan dan mengubah sentimen negatif menjadi positif",
+        "prioritas": 3
+      }
+    ],
+    "catatan_keterbatasan": "Data hanya mencakup jumlah ulasan per sentimen tanpa detail teks atau kategori masalah."
+  }
+}

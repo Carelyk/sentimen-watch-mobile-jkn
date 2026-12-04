@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-04",
+  "app": "Mobile JKN",
+  "summary": {
+    "total": 200,
+    "positif": 60,
+    "negatif": 73,
+    "netral": 67,
+    "pos_ratio": 0.3,
+    "neg_ratio": 0.365
+  },
+  "baseline": {
+    "days": 7,
+    "neg_ratio": 0.2929
+  },
+  "verdict": {
+    "anomaly": true,
+    "reasons": [
+      "rasio negatif >= 35% (36.5%)"
+    ]
+  },
+  "provider": "groq",
+  "insight": {
+    "ringkasan": "Pada 2026-12-04 terdapat 200 ulasan; positif 60 (30%), negatif 73 (36.5%), netral 67 (33.5%).",
+    "tren": "Rasio negatif naik signifikan dari 29.29% (baseline 7 hari) menjadi 36.5% (+7.21 poin). Data rasio positif baseline tidak tersedia sehingga tidak dapat dibandingkan.",
+    "anomali": [
+      {
+        "temuan": "Negatif ratio melebihi ambang 35%",
+        "bukti_angka": "Negatif 73/200 = 36.5% vs baseline 29.29%",
+        "dugaan_penyebab": "Kemungkinan ada perubahan fitur atau masalah layanan baru (misalnya downtime, proses klaim lebih lama) yang memicu keluhan."
+      }
+    ],
+    "rekomendasi": [
+      {
+        "tindakan": "Lakukan analisis teks ulasan untuk mengidentifikasi keluhan utama.",
+        "alasan": "Menemukan akar masalah spesifik sebelum perbaikan.",
+        "prioritas": 1
+      },
+      {
+        "tindakan": "Prioritaskan perbaikan atau penyesuaian fitur yang paling banyak dikeluhkan.",
+        "alasan": "Mengurangi sumber frustrasi pengguna secara langsung.",
+        "prioritas": 2
+      },
+      {
+        "tindakan": "Komunikasikan perbaikan dan rencana aksi kepada pengguna melalui catatan pembaruan dan notifikasi.",
+        "alasan": "Meningkatkan kepercayaan dan mengurangi persepsi negatif.",
+        "prioritas": 3
+      }
+    ],
+    "catatan_keterbatasan": "Hanya tersedia data agregat rasio; tidak ada detail kategori keluhan atau data historis lebih panjang."
+  }
+}

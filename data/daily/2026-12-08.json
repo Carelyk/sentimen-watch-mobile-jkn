@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-08",
+  "app": "Mobile JKN",
+  "summary": {
+    "total": 200,
+    "positif": 73,
+    "negatif": 71,
+    "netral": 56,
+    "pos_ratio": 0.365,
+    "neg_ratio": 0.355
+  },
+  "baseline": {
+    "days": 7,
+    "neg_ratio": 0.3157
+  },
+  "verdict": {
+    "anomaly": true,
+    "reasons": [
+      "rasio negatif >= 35% (35.5%)"
+    ]
+  },
+  "provider": "groq",
+  "insight": {
+    "ringkasan": "Pada 8 Des 2026 terdapat 200 ulasan: positif 73 (36.5%), negatif 71 (35.5%), netral 56 (28%). Rasio negatif naik menjadi 35.5% dibanding baseline 31.57%.",
+    "tren": "Negatif meningkat sekitar 4 poin persentase, menandakan penurunan kepuasan; data positif tidak memiliki pembanding baseline sehingga tidak dapat dievaluasi perubahannya.",
+    "anomali": [
+      {
+        "temuan": "Lonjakan rasio negatif",
+        "bukti_angka": "Negatif 71/200 = 35.5% vs baseline 31.57%",
+        "dugaan_penyebab": "Kemungkinan terkait pembaruan aplikasi terbaru atau gangguan layanan yang meningkatkan keluhan pengguna."
+      }
+    ],
+    "rekomendasi": [
+      {
+        "tindakan": "Analisis mendalam ulasan negatif terbaru untuk mengidentifikasi isu spesifik",
+        "alasan": "Menemukan akar masalah memungkinkan perbaikan yang tepat sasaran",
+        "prioritas": 1
+      },
+      {
+        "tindakan": "Evaluasi dan perbaiki (atau rollback) perubahan fitur atau performa yang baru dirilis",
+        "alasan": "Jika perubahan menyebabkan ketidakpuasan, perbaikan cepat dapat menurunkan rasio negatif",
+        "prioritas": 2
+      },
+      {
+        "tindakan": "Perkuat komunikasi dengan pengguna via update di Play Store dan kanal dukungan, serta monitor sentimen harian",
+        "alasan": "Transparansi meningkatkan kepercayaan dan memungkinkan deteksi dini tren negatif selanjutnya",
+        "prioritas": 3
+      }
+    ],
+    "catatan_keterbatasan": "Data hanya berupa agregat jumlah ulasan; tidak ada detail teks atau segmentasi pengguna, sehingga penyebab pasti tidak dapat dipastikan."
+  }
+}

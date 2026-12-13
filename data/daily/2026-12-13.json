@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-13",
+  "app": "Mobile JKN",
+  "summary": {
+    "total": 200,
+    "positif": 58,
+    "negatif": 74,
+    "netral": 68,
+    "pos_ratio": 0.29,
+    "neg_ratio": 0.37
+  },
+  "baseline": {
+    "days": 7,
+    "neg_ratio": 0.3186
+  },
+  "verdict": {
+    "anomaly": true,
+    "reasons": [
+      "rasio negatif >= 35% (37.0%)"
+    ]
+  },
+  "provider": "groq",
+  "insight": {
+    "ringkasan": "Pada 13 Des 2026 terdapat 200 ulasan: 58 positif (29%), 74 negatif (37%), 68 netral (34%).",
+    "tren": "Rasio ulasan negatif naik dari 31.86% (baseline 7 hari) menjadi 37.0%, peningkatan +5.14 poin; rasio positif tetap rendah.",
+    "anomali": [
+      {
+        "temuan": "Rasio negatif melebihi ambang 35%",
+        "bukti_angka": "Negatif 74/200 = 37.0% vs baseline 31.86%",
+        "dugaan_penyebab": "Kemungkinan ada pembaruan aplikasi atau gangguan layanan yang memicu keluhan pengguna."
+      }
+    ],
+    "rekomendasi": [
+      {
+        "tindakan": "Lakukan analisis akar penyebab dengan meninjau log error, perubahan kode, dan laporan layanan pada periode terakhir.",
+        "alasan": "Menidentifikasi masalah teknis atau operasional yang menyebabkan lonjakan keluhan.",
+        "prioritas": 1
+      },
+      {
+        "tindakan": "Segera perbaiki isu kritis yang teridentifikasi dan komunikasikan perbaikan serta permintaan maaf kepada pengguna melalui update release notes dan notifikasi dalam aplikasi.",
+        "alasan": "Mengurangi sentimen negatif dan memulihkan kepercayaan pengguna.",
+        "prioritas": 2
+      },
+      {
+        "tindakan": "Implementasikan dasbor pemantauan sentimen harian dengan ambang peringatan otomatis.",
+        "alasan": "Mencegah terulangnya lonjakan negatif secara proaktif.",
+        "prioritas": 3
+      }
+    ],
+    "catatan_keterbatasan": "Analisis terbatas pada data agregat rasio; tidak ada detail isi ulasan atau faktor eksternal lainnya."
+  }
+}

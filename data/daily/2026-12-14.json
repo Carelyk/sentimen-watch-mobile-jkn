@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-14",
+  "app": "Mobile JKN",
+  "summary": {
+    "total": 200,
+    "positif": 62,
+    "negatif": 74,
+    "netral": 64,
+    "pos_ratio": 0.31,
+    "neg_ratio": 0.37
+  },
+  "baseline": {
+    "days": 7,
+    "neg_ratio": 0.3329
+  },
+  "verdict": {
+    "anomaly": true,
+    "reasons": [
+      "rasio negatif >= 35% (37.0%)"
+    ]
+  },
+  "provider": "groq",
+  "insight": {
+    "ringkasan": "Pada 14 Des 2026 terdapat 200 ulasan; rasio negatif 0.37 (37 %) naik dibanding baseline 7 hari sebelumnya 0.3329 (33.29 %). Positif 0.31 (31 %) dan netral 0.32 (32 %).",
+    "tren": "Sentimen negatif meningkat sekitar 3.71 ppt, menandakan penurunan kepuasan dibanding periode sebelumnya; rasio positif dan netral relatif stabil karena tidak ada data baseline untuk keduanya.",
+    "anomali": [
+      {
+        "temuan": "Rasio negatif melebihi ambang 35 %",
+        "bukti_angka": "Negatif 0.37 (37 %) vs baseline 0.3329 (33.29 %)",
+        "dugaan_penyebab": "Kemungkinan adanya perubahan fitur atau bug pada versi terbaru aplikasi yang menimbulkan keluhan pengguna."
+      }
+    ],
+    "rekomendasi": [
+      {
+        "tindakan": "Lakukan analisis akar penyebab (root‑cause) pada versi aplikasi terbaru, termasuk log crash dan perubahan fitur.",
+        "alasan": "Identifikasi masalah spesifik yang memicu keluhan negatif sehingga dapat ditangani cepat.",
+        "prioritas": 1
+      },
+      {
+        "tindakan": "Perbaiki atau rollback fitur yang menimbulkan keluhan, lalu rilis pembaruan dengan perbaikan jelas.",
+        "alasan": "Mengurangi sentimen negatif dan memulihkan kepercayaan pengguna.",
+        "prioritas": 2
+      },
+      {
+        "tindakan": "Respon aktif terhadap ulasan negatif di Google Play, jelaskan tindakan perbaikan, dan monitor perubahan rasio sentimen selama 3 hari ke depan.",
+        "alasan": "Komunikasi transparan dapat menurunkan frustrasi pengguna dan meningkatkan persepsi positif.",
+        "prioritas": 3
+      }
+    ],
+    "catatan_keterbatasan": "Data hanya berupa agregat total, positif, negatif, netral; tidak ada detail per versi, demografi, atau teks ulasan sehingga penyebab pasti tidak dapat dipastikan."
+  }
+}

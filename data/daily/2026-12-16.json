@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-16",
+  "app": "Mobile JKN",
+  "summary": {
+    "total": 200,
+    "positif": 62,
+    "negatif": 72,
+    "netral": 66,
+    "pos_ratio": 0.31,
+    "neg_ratio": 0.36
+  },
+  "baseline": {
+    "days": 7,
+    "neg_ratio": 0.3421
+  },
+  "verdict": {
+    "anomaly": true,
+    "reasons": [
+      "rasio negatif >= 35% (36.0%)"
+    ]
+  },
+  "provider": "groq",
+  "insight": {
+    "ringkasan": "Pada 16 Des 2026 terdapat 200 ulasan; positif 62 (31%), negatif 72 (36%), netral 66 (33%).",
+    "tren": "Rasio negatif naik menjadi 36.0% dibanding baseline 7 hari sebelumnya 34.21%, melewati ambang 35%; rasio positif tetap sekitar 31%.",
+    "anomali": [
+      {
+        "temuan": "Negatif ratio exceeds 35% threshold",
+        "bukti_angka": "Negatif 72/200 = 36.0% vs baseline 34.21%",
+        "dugaan_penyebab": "Kemungkinan adanya perubahan fitur atau bug terbaru yang menurunkan kepuasan pengguna"
+      }
+    ],
+    "rekomendasi": [
+      {
+        "tindakan": "Lakukan analisis penyebab negatif dengan menelaah ulasan terperinci dan log perubahan aplikasi terbaru",
+        "alasan": "Mengidentifikasi akar masalah sebelum perbaikan",
+        "prioritas": 1
+      },
+      {
+        "tindakan": "Prioritaskan perbaikan bug atau fitur yang paling banyak dikeluhkan dalam ulasan negatif",
+        "alasan": "Menurunkan rasio negatif secara cepat",
+        "prioritas": 2
+      },
+      {
+        "tindakan": "Komunikasikan perbaikan dan rencana ke pengguna melalui update notes dan kanal dukungan",
+        "alasan": "Meningkatkan kepercayaan dan mengubah persepsi negatif menjadi positif",
+        "prioritas": 3
+      }
+    ],
+    "catatan_keterbatasan": "Tidak ada keterbatasan data signifikan untuk analisis ini"
+  }
+}

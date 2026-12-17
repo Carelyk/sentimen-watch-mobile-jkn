@@ -712,3 +712,4 @@ date,total,positif,negatif,netral,pos_ratio,neg_ratio,anomaly,llm_provider
 2026-12-13,200,58,74,68,0.29,0.37,1,groq
 2026-12-14,200,62,74,64,0.31,0.37,1,groq
 2026-12-16,200,67,74,59,0.335,0.37,1,groq
+2026-12-17,200,65,75,60,0.325,0.375,1,groq

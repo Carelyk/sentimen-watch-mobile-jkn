@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-17",
+  "app": "Mobile JKN",
+  "summary": {
+    "total": 200,
+    "positif": 65,
+    "negatif": 75,
+    "netral": 60,
+    "pos_ratio": 0.325,
+    "neg_ratio": 0.375
+  },
+  "baseline": {
+    "days": 7,
+    "neg_ratio": 0.3443
+  },
+  "verdict": {
+    "anomaly": true,
+    "reasons": [
+      "rasio negatif >= 35% (37.5%)"
+    ]
+  },
+  "provider": "groq",
+  "insight": {
+    "ringkasan": "Pada 17 Des 2026 terdapat 200 ulasan; 65 positif (32.5%), 75 negatif (37.5%), 60 netral (30%).",
+    "tren": "Rasio negatif naik dari 34.43% (baseline 7 hari) menjadi 37.5%, meningkat 3.07 poin persentase. Data baseline untuk rasio positif dan netral tidak tersedia, sehingga perbandingan terbatas pada rasio negatif.",
+    "anomali": [
+      {
+        "temuan": "Negatif ratio >= 35%",
+        "bukti_angka": "Negatif 75/200 = 37.5% (baseline 34.43%)",
+        "dugaan_penyebab": "Kemungkinan bug atau penurunan performa setelah update terbaru, atau perubahan kebijakan layanan yang tidak disukai pengguna."
+      }
+    ],
+    "rekomendasi": [
+      {
+        "tindakan": "Lakukan investigasi teknis pada versi aplikasi terbaru (log error, performa, perubahan fitur).",
+        "alasan": "Menemukan akar penyebab peningkatan keluhan negatif yang dapat diatasi dengan perbaikan cepat.",
+        "prioritas": 1
+      },
+      {
+        "tindakan": "Analisis isi ulasan negatif untuk mengidentifikasi tema utama (mis: login gagal, loading lama).",
+        "alasan": "Memberikan wawasan spesifik tentang masalah yang dirasakan pengguna sehingga solusi dapat ditargetkan.",
+        "prioritas": 2
+      },
+      {
+        "tindakan": "Komunikasikan perbaikan atau panduan sementara kepada pengguna melalui update di Play Store dan kanal dukungan.",
+        "alasan": "Mengurangi frustrasi pengguna dan memperbaiki persepsi publik sambil menunggu perbaikan teknis.",
+        "prioritas": 3
+      }
+    ],
+    "catatan_keterbatasan": "Tidak ada data baseline untuk rasio positif dan netral, sehingga perbandingan tren terbatas pada rasio negatif."
+  }
+}

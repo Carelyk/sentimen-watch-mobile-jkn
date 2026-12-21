@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-21",
+  "app": "Mobile JKN",
+  "summary": {
+    "total": 200,
+    "positif": 74,
+    "negatif": 63,
+    "netral": 63,
+    "pos_ratio": 0.37,
+    "neg_ratio": 0.315
+  },
+  "baseline": {
+    "days": 7,
+    "neg_ratio": 0.3393
+  },
+  "verdict": {
+    "anomaly": false,
+    "reasons": []
+  },
+  "provider": null,
+  "insight": null
+}

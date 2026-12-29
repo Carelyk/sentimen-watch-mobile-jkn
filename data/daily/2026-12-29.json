@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-29",
+  "app": "Mobile JKN",
+  "summary": {
+    "total": 200,
+    "positif": 55,
+    "negatif": 74,
+    "netral": 71,
+    "pos_ratio": 0.275,
+    "neg_ratio": 0.37
+  },
+  "baseline": {
+    "days": 7,
+    "neg_ratio": 0.3271
+  },
+  "verdict": {
+    "anomaly": true,
+    "reasons": [
+      "rasio negatif >= 35% (37.0%)"
+    ]
+  },
+  "provider": "groq",
+  "insight": {
+    "ringkasan": "Pada 29 Des 2026 terdapat 200 ulasan aplikasi Mobile JKN; rasio negatif 0.37 (37 %) naik dibanding baseline 7 hari sebelumnya 0.3271 (32.71 %).",
+    "tren": "Negatif meningkat sekitar 4.3 poin persentase, sementara rasio positif tetap pada 0.275 (27.5 %) dan netral 0.355 (35.5 %). Total ulasan tidak berubah signifikan.",
+    "anomali": [
+      {
+        "temuan": "Negatif ratio exceeds threshold 35 %",
+        "bukti_angka": "Negatif: 74/200 = 0.37 (37 %) vs baseline 0.3271 (32.71 %)",
+        "dugaan_penyebab": "Kemungkinan adanya pembaruan aplikasi baru atau masalah performa yang menimbulkan keluhan pengguna."
+      }
+    ],
+    "rekomendasi": [
+      {
+        "tindakan": "Lakukan analisis mendalam pada log error dan detail ulasan untuk mengidentifikasi isu teknis spesifik",
+        "alasan": "Menemukan akar masalah dapat menurunkan rasio negatif secara cepat",
+        "prioritas": 1
+      },
+      {
+        "tindakan": "Komunikasikan secara proaktif kepada pengguna tentang status perbaikan dan rencana update",
+        "alasan": "Transparansi meningkatkan kepercayaan dan dapat meredam keluhan lebih lanjut",
+        "prioritas": 2
+      },
+      {
+        "tindakan": "Uji coba perbaikan UI/UX secara terbatas (A/B testing) sebelum peluncuran penuh",
+        "alasan": "Memastikan solusi efektif tanpa menimbulkan efek samping pada segmen pengguna lain",
+        "prioritas": 3
+      }
+    ],
+    "catatan_keterbatasan": "Analisis terbatas pada metrik sentimen; tidak ada detail tema ulasan atau data demografis pengguna."
+  }
+}

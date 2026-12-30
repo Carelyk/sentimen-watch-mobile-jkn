@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-30",
+  "app": "Mobile JKN",
+  "summary": {
+    "total": 200,
+    "positif": 59,
+    "negatif": 77,
+    "netral": 64,
+    "pos_ratio": 0.295,
+    "neg_ratio": 0.385
+  },
+  "baseline": {
+    "days": 7,
+    "neg_ratio": 0.3321
+  },
+  "verdict": {
+    "anomaly": true,
+    "reasons": [
+      "rasio negatif >= 35% (38.5%)"
+    ]
+  },
+  "provider": "groq",
+  "insight": {
+    "ringkasan": "Pada 30 Des 2026 terdapat 200 ulasan; positif 59 (29.5%), negatif 77 (38.5%), netral 64 (32%).",
+    "tren": "Rasio negatif naik menjadi 38.5% dibanding baseline 7 hari sebelumnya 33.21%, menunjukkan penurunan sentimen dibanding periode sebelumnya; rasio positif tidak dapat dibandingkan karena tidak ada data baseline.",
+    "anomali": [
+      {
+        "temuan": "Lonjakan rasio negatif",
+        "bukti_angka": "Negatif 77/200 = 38.5% vs baseline 33.21%",
+        "dugaan_penyebab": "Kemungkinan terkait pembaruan aplikasi terbaru atau masalah layanan yang meningkatkan keluhan pengguna."
+      }
+    ],
+    "rekomendasi": [
+      {
+        "tindakan": "Lakukan analisis akar penyebab pada ulasan negatif, fokus pada versi aplikasi terbaru dan masalah teknis.",
+        "alasan": "Menangkap penyebab utama untuk menghentikan penurunan sentimen.",
+        "prioritas": 1
+      },
+      {
+        "tindakan": "Perbaiki masalah yang teridentifikasi (misalnya bug, performa) dan rilis pembaruan dengan catatan perbaikan jelas.",
+        "alasan": "Mengurangi keluhan dan meningkatkan kepuasan pengguna.",
+        "prioritas": 2
+      },
+      {
+        "tindakan": "Tingkatkan pemantauan sentimen harian dan balas ulasan negatif secara proaktif.",
+        "alasan": "Mencegah akumulasi negatif dan memperbaiki persepsi publik.",
+        "prioritas": 3
+      }
+    ],
+    "catatan_keterbatasan": "Analisis hanya berdasar angka agregat; tidak ada detail per versi, kategori keluhan, atau data demografis."
+  }
+}
